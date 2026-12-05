@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Imran Ali — AI Engineer</title>
+  <meta name="description" content="Portfolio of Mohammed Imran Ali — AI Engineer. RAG, agentic systems, governed AI workflows, and enterprise IT leadership.">
+  <style>
+    :root{
+      --bg:#0b0d12;
+    --bg-alt:#11141b;
+    --card:#161a23;
+    --border:#242938;
+    --text:#e7e9ee;
+          --text-dim:#9aa3b2;
+    --accent:#6ee7b7;
+    --accent-2:#60a5fa;
+    --radius:14px;
+}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+        margin:0;
+    background:radial-gradient(1200px 600px at 80% -10%, #15223a 0%, transparent 60%),
+                     radial-gradient(900px 500px at -10% 10%, #1a2b22 0%, transparent 55%),
+                     var(--bg);
+    color:var(--text);
+    font-family:"Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    line-height:1.6;
+}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px;}
+  header.hero{padding:96px 0 56px;}
+  .eyebrow{
+        color:var(--accent);
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:14px;
+  }
+  h1{font-size:clamp(32px,5vw,52px);margin:0 0 8px;line-height:1.1;}
+  .role{color:var(--text-dim);font-size:clamp(16px,2.4vw,20px);margin:0 0 24px;}
+  .tagline{max-width:640px;color:var(--text-dim);font-size:16px;}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
+  .links a{
+        display:inline-flex;align-items:center;gap:8px;
+    padding:10px 16px;border-radius:999px;
+    border:1px solid var(--border);
+    color:var(--text);text-decoration:none;
+    font-size:14px;font-weight:500;
+    background:var(--card);
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .links a:hover{border-color:var(--accent-2);transform:translateY(-1px);}
+  section{padding:48px 0;border-top:1px solid var(--border);}
+  h2{
+        font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--text-dim);margin:0 0 28px;font-weight:700;
+}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+  .card{
+        background:var(--card);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:24px;
+  }
+  .card h3{margin:0 0 8px;font-size:18px;}
+  .card .meta{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px;}
+  .card p{color:var(--text-dim);font-size:14px;margin:0 0 14px;}
+  .card .stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+  .pill{
+        font-size:11px;color:var(--text-dim);
+    border:1px solid var(--border);
+    padding:3px 9px;border-radius:999px;
+}
+  .card a.proj-link{color:var(--accent-2);font-size:13px;font-weight:600;text-decoration:none;}
+  .card a.proj-link:hover{text-decoration:underline;}
+  .about p{color:var(--text-dim);font-size:15px;max-width:720px;}
+  .certs{display:flex;flex-wrap:wrap;gap:10px;}
+  .certs .pill{font-size:12px;padding:6px 12px;}
+  footer{padding:48px 0 80px;color:var(--text-dim);font-size:13px;border-top:1px solid var(--border);}
+  footer a{color:var(--text-dim);}
+  @media (max-width:600px){header.hero{padding:64px 0 40px;}}
+</style>
+  </head>
+  <body>
+  <div class="wrap">
+
+    <header class="hero">
+    <div class="eyebrow">AI Engineer</div>
+      <h1>Mohammed Imran Ali</h1>
+    <p class="role">Assistant Manager, IT Service Desk @ Cotiviti · Author, "Python, Start to Agent"</p>
+        <p class="tagline">
+      11+ years in enterprise IT, now building agentic AI systems — RAG pipelines,
+      multi-agent orchestration, and governed AI workflows for regulated environments.
+        Based in Hyderabad, India, open to roles in Europe, North America, and remote.
+      </p>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/imran-ali-mohammed" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/emran-Automation-Techlead" target="_blank" rel="noopener">GitHub (AI projects)</a>
+        <a href="https://github.com/Imranalimohammed-AI" target="_blank" rel="noopener">GitHub (official)</a>
+        <a href="https://huggingface.co/EmranAIShaper" target="_blank" rel="noopener">Hugging Face</a>
+      </div>
+    </header>
+
+    <section class="about">
+      <h2>About</h2>
+      <p>
+        I lead 30+ engineers across Fortune 500 healthcare accounts at Cotiviti, with a background
+      spanning IT service delivery, cybersecurity/digital forensics, and — over the last couple of
+      years — self-directed agentic AI engineering. I design AI systems the way I run IT operations:
+      with governance, auditability, and failure modes built in from the start, not bolted on after.
+        I'm the author of <em>Python, Start to Agent</em>, a guide to building production-grade agentic
+        systems with Python, LangChain, LangGraph, and MCP.
+    </p>
+  </section>
+
+  <section class="projects">
+      <h2>Key Projects</h2>
+      <div class="grid">
+
+        <div class="card">
+          <div class="meta">Governed RAG · Insurance</div>
+          <h3>Governed Claims Coverage Engine</h3>
+          <p>
+            An insurance-claims coverage assistant built for a regulated domain: hybrid BM25 +
+            embedding retrieval, a triage/escalation model cascade, mandatory citations, abstention
+            when evidence is weak, human-review routing, and a full audit trail.
+          </p>
+          <div class="stack">
+            <span class="pill">Python</span><span class="pill">RAG</span>
+            <span class="pill">Hybrid Retrieval</span><span class="pill">Governance</span>
+          </div>
+          <a class="proj-link" href="https://huggingface.co/spaces/EmranAIShaper/governed-claims-coverage-engine" target="_blank" rel="noopener">Live demo →</a>
+        </div>
+
+        <div class="card">
+          <div class="meta">Governed Workflow · Enterprise</div>
+        <h3>OpsBridge AI</h3>
+        <p>
+          A governed AI workflow for Policy and Content Ops: BM25 retrieval exposed through an
+          MCP server, deployed serverless on AWS (Lambda, API Gateway, DynamoDB), with access
+          control and retrieval provenance as first-class architecture.
+          </p>
+          <div class="stack">
+            <span class="pill">FastAPI</span><span class="pill">MCP</span>
+            <span class="pill">AWS Lambda</span><span class="pill">DynamoDB</span>
+          </div>
+          <a class="proj-link" href="https://github.com/emran-Automation-Techlead/opsbridge-ai" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div class="meta">Multi-Agent · Research</div>
+          <h3>AgentFlow</h3>
+          <p>
+            A multi-agent research pipeline — Planner → parallel Researchers → Critic → Writer —
+          demonstrating orchestration patterns for decomposing open-ended research tasks across
+          cooperating agents.
+          </p>
+          <div class="stack">
+            <span class="pill">LangGraph</span><span class="pill">Multi-Agent</span>
+          </div>
+          <a class="proj-link" href="https://github.com/emran-Automation-Techlead/multi-agent-research" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div class="meta">Internal Tooling · Cotiviti</div>
+        <h3>ARIA</h3>
+        <p>
+          An internal RAG chatbot answering technical queries for all internal teams, built on a
+          knowledge base of 2,000+ articles — extending gains from leading IT Service Desk support
+          (30+ engineers, 96% SLA).
+          </p>
+          <div class="stack">
+            <span class="pill">Python</span><span class="pill">RAG</span><span class="pill">LLM</span>
+          </div>
+          <a class="proj-link" href="https://github.com/Imranalimohammed-AI" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div class="meta">Infrastructure</div>
+          <h3>CloudPulse</h3>
+          <p>
+            A self-healing, cost-aware AWS infrastructure reference platform: Terraform, EKS,
+            OPA/policy-as-code, and GitHub Actions with OIDC — applying the same governance-first
+            thinking to infra as to AI systems.
+        </p>
+        <div class="stack">
+          <span class="pill">Terraform</span><span class="pill">EKS</span><span class="pill">OPA</span>
+        </div>
+      </div>
+
+        <div class="card">
+          <div class="meta">Frontend</div>
+          <h3>Enterprise IT Copilot</h3>
+        <p>
+            A production-grade AI assistant frontend — React 18, TypeScript, Tailwind — supporting
+          Claude as the default LLM alongside six-provider support (GPT-4/3.5, Llama, Qwen, Mistral),
+            with full accessibility and dark mode.
+          </p>
+          <div class="stack">
+            <span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Tailwind</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="certs">
+      <h2>Certifications & Credentials</h2>
+      <div class="certs">
+        <span class="pill">ITIL V3</span>
+        <span class="pill">Lean Six Sigma Green Belt</span>
+      <span class="pill">PCAP Python</span>
+      <span class="pill">Microsoft Azure Fundamentals (AZ-900)</span>
+        <span class="pill">Microsoft Azure AI Fundamentals (AI-900)</span>
+        <span class="pill">Anthropic Claude Code 101</span>
+        <span class="pill">PG Diploma, Cybersecurity & Digital Forensics — University of Hyderabad</span>
+      <span class="pill">B.Sc. Computer Science — Osmania University</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Mohammed Imran Ali — built on GitHub Pages.</p>
+    </footer>
+
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+  </body>
+  </html>
+  
